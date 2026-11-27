@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>대학 AI 활용 윤리 가이드라인 · 학습자용 인터랙티브 가이드</title>
+<meta name="description" content="교육부·한국대학교육협의회 「대학 AI 활용 윤리 가이드라인」 중 학습자가 알아야 할 원칙과 실천 지침을 직접 체험하며 익히는 인터랙티브 페이지" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="brand-dot"></span>AI 윤리 가이드</a>
+  <nav aria-label="섹션 이동">
+    <ul id="navLinks">
+      <li><a href="#video" data-sec="video">영상</a></li>
+      <li><a href="#purpose" data-sec="purpose">목적</a></li>
+      <li><a href="#principles" data-sec="principles">5대 원칙</a></li>
+      <li><a href="#practice" data-sec="practice">실천 지침</a></li>
+      <li><a href="#assessment" data-sec="assessment">평가·권리</a></li>
+      <li><a href="#checklist" data-sec="checklist">체크리스트</a></li>
+      <li><a href="#quiz" data-sec="quiz">퀴즈</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div>
+    <div class="hero-card reveal">
+      <span class="badge">학습자용 핵심 가이드 · 특강 자료</span>
+      <span class="short-line"></span>
+      <h1>대학 AI 활용 윤리<br />가이드라인</h1>
+      <p class="hero-sub">수업 · 과제 · 시험 · 평가에서 학습자가 알아야 할 원칙과 실천 지침을 읽고, 눌러 보고, 직접 점검해 보세요.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#video">▶ 영상 보기</a>
+        <a class="btn ghost" href="#purpose">내용 읽기</a>
+        <a class="btn ghost" href="#checklist">바로 자가 진단</a>
+      </div>
+      <p class="source">기반 자료: 교육부 · 한국대학교육협의회 「대학 AI 활용 윤리 가이드라인」 (2026. 8. 21.)</p>
+    </div>
+    <div class="hero-art reveal" aria-hidden="true">
+      <div class="art-circle c1"></div><div class="art-circle c2"></div>
+      <div class="art-label">AI<br />ETHICS</div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="sec" id="video">
+    <div class="sec-head reveal">
+      <span class="num">▶</span>
+      <div><h2>1분 30초 설명 영상</h2><p class="sec-sub">핵심 내용을 먼저 영상으로 훑어보세요 · 소리를 켜면 배경음악이 나와요</p></div>
+    </div>
+    <div class="video-wrap reveal">
+      <video id="guideVideo" controls preload="metadata" playsinline poster="poster.jpg">
+        <source src="ai-ethics-motion.mp4" type="video/mp4" />
+        이 브라우저는 video 태그를 지원하지 않아요.
+      </video>
+      <div class="video-tools">
+        <span class="muted tiny">단축키: Space 재생/일시정지 · ← → 5초 이동 · F 전체화면</span>
+        <div class="rate" role="group" aria-label="재생 속도">
+          <button type="button" data-rate="0.75">0.75×</button>
+          <button type="button" data-rate="1" class="on">1×</button>
+          <button type="button" data-rate="1.25">1.25×</button>
+          <button type="button" data-rate="1.5">1.5×</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 PURPOSE -->
+  <section class="sec" id="purpose">
+    <div class="sec-head reveal">
+      <span class="num">01</span>
+      <div><h2>가이드라인의 목적과 학습자의 관점</h2><p class="sec-sub">왜 ‘책임 있는 AI 활용’인가?</p></div>
+    </div>
+    <div class="grid-3">
+      <article class="card tilt reveal">
+        <h3><i class="dot"></i>자율적 · 예방적 행동 가이드</h3>
+        <p>AI 활용을 일률적으로 금지하거나 처벌하기 위한 규정이 아닙니다.</p>
+        <p>대학 구성원이 스스로 판단하고 책임 있게 실천하도록 돕는 <strong>살아있는 공통 기준</strong>입니다.</p>
+      </article>
+      <article class="card tilt reveal">
+        <h3><i class="dot sky"></i>협업자로서의 AI</h3>
+        <p>학습자에게 AI는 결과물을 대신 만들어 내는 도구가 아닙니다.</p>
+        <p><strong>자신의 사고와 학습을 확장하고 지식을 공유하는 협업자(보조 도구)</strong>로 활용해야 합니다.</p>
+      </article>
+      <article class="card tilt reveal">
+        <h3><i class="dot green"></i>교수 · 학습 현장 적용</h3>
+        <p>대학의 <strong>수업, 과제, 시험 및 평가</strong> 등 교수·학습 전 과정이 대상입니다.</p>
+        <p class="muted">※ 연구 활동에서의 AI 활용은 본 가이드라인에 포함되지 않습니다.</p>
+      </article>
+    </div>
+    <div class="callout reveal"><strong>핵심 메시지</strong> “AI를 쓸 것인가 말 것인가”를 넘어, <strong>교육 목표와 학문적 정직성 안에서 어떻게 책임 있게 활용할 것인가</strong>가 핵심입니다.</div>
+  </section>
+
+  <!-- 02 PRINCIPLES -->
+  <section class="sec alt" id="principles">
+    <div class="sec-head reveal">
+      <span class="num">02</span>
+      <div><h2>대학 공동체 5대 핵심 원칙 &amp; 12개 세부 원칙</h2><p class="sec-sub">교수자와 학습자가 함께 지키는 공통 기준 · 원칙을 눌러 보세요</p></div>
+    </div>
+    <div class="principles reveal">
+      <div class="pr-tabs" id="prTabs" role="tablist" aria-label="5대 핵심 원칙"></div>
+      <div class="pr-panel card" id="prPanel" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- 03 PRACTICE -->
+  <section class="sec" id="practice">
+    <div class="sec-head reveal">
+      <span class="num">03</span>
+      <div><h2>학습자를 위한 실천 가이드라인</h2><p class="sec-sub">5대 원칙별로 직접 체험하며 익히기</p></div>
+    </div>
+
+    <!-- 3-1 policy -->
+    <div class="block reveal">
+      <h3 class="block-title"><span class="tag">03-1</span>수업에서의 AI 활용 방침 3유형</h3>
+      <div class="callout"><strong>먼저 확인!</strong> 강의계획서 · 공지사항 · 과제별 지침을 확인하세요(학기 중 변경 가능). 불분명하면 <strong>반드시 사전에 교수자에게 확인하고 동의</strong>를 받아야 합니다.</div>
+      <div class="seg" id="policySeg" role="tablist" aria-label="활용 방침 유형"></div>
+      <div class="card policy-card" id="policyCard" aria-live="polite"></div>
+    </div>
+
+    <!-- 3-1b misconduct -->
+    <div class="block reveal">
+      <h3 class="block-title"><span class="tag">03-1</span>부정행위로 인정되는 6가지 사례 <small>카드를 눌러 유형을 확인하세요</small></h3>
+      <div class="flip-grid" id="flipGrid"></div>
+      <div class="card code-card">
+        <h4>인용 · 출처 표기 방식</h4>
+        <p>교수자가 지정한 표기법을 우선 따르고, 별도 규정이 없으면 <strong>APA / MLA</strong> 스타일을 참조합니다.</p>
+        <div class="code-box"><strong>[APA]</strong> AI Company Name. (year). <em>Tool Name/Model</em> [Description; e.g., Large language model]. URL<br />• 괄호 인용: (AI Company Name, year)<br />• 서술 인용: AI Company Name (year)</div>
+      </div>
+    </div>
+
+    <!-- 3-2/3 responsibility + transparency -->
+    <div class="block reveal">
+      <h3 class="block-title"><span class="tag">03-2·3</span>책임성 · 투명성 · 검증</h3>
+      <div class="grid-3">
+        <article class="card tilt">
+          <h3><i class="dot"></i>결과에 대한 전적 책임</h3>
+          <ul><li>결과물의 진실성, 성적, 부정행위 인정, 법적 책임 모두 <strong>본인 책임</strong></li><li>AI 생성물은 그대로 제출하지 않고 <strong>최종 판단 후 직접 재구성</strong></li><li>타인의 저작권 · 초상권 · 인격권 침해 주의</li></ul>
+        </article>
+        <article class="card tilt">
+          <h3><i class="dot sky"></i>사용 사실 · 과정 공개</h3>
+          <p>미공개 제출은 출처 미인용과 같은 문제로 판단될 수 있어요. 과정 공개 시 포함 가능한 항목:</p>
+          <div class="chips"><span>사용 도구</span><span>사용 단계</span><span>입력 프롬프트</span><span>수정·재구성 내용</span><span>학습 소감</span><span>출력 화면 캡처</span></div>
+        </article>
+        <article class="card tilt">
+          <h3><i class="dot green"></i>정보 검증 의무</h3>
+          <ul><li>AI 생성물은 오류 · 왜곡 · <strong>환각(Hallucination)</strong> · 편향을 포함할 수 있음</li><li>AI 정보는 <strong>‘2차 자료’</strong> — 신뢰할 수 있는 <strong>1차 문헌과 대조 검증</strong></li></ul>
+        </article>
+      </div>
+    </div>
+
+    <!-- 3-4/5 fairness + security game -->
+    <div class="block reveal">
+      <h3 class="block-title"><span class="tag">03-4·5</span>이걸 AI에 입력해도 될까? <small>미니 게임</small></h3>
+      <div class="game card">
+        <div class="game-top"><span id="gameScore">0 / 6</span><button class="btn small ghost" id="gameReset" type="button">다시 하기</button></div>
+        <div class="game-item" id="gameItem" aria-live="polite"></div>
+        <div class="game-btns">
+          <button class="btn ok" id="gameYes" type="button">입력해도 된다</button>
+          <button class="btn no" id="gameNo" type="button">입력하면 안 된다</button>
+        </div>
+        <p class="game-fb" id="gameFb" aria-live="polite"></p>
+      </div>
+      <div class="grid-2 mt">
+        <article class="card"><h3><i class="dot green"></i>공정성 (비차별 · 포용성)</h3><ul><li>성별 · 인종 · 사회적 배경 등에 따른 일반화·차별 표현이 있는지 검토, 발견 시 <strong>수정·재구성</strong></li><li>장애 학생 지원 보조 기술 등 다양한 배경의 학습자도 접근 가능하게 사용</li></ul></article>
+        <article class="card"><h3><i class="dot orange"></i>안전성 · 의존 경계</h3><ul><li>대학 공식 승인 및 교수자 허용 도구 사용</li><li><strong>과도한 의존 주의</strong> — 비판적 사고로 활용 후 자기 이해도를 스스로 점검</li><li>AI 생성 코드의 에러 · 보안 취약점 주의</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 ASSESSMENT -->
+  <section class="sec alt" id="assessment">
+    <div class="sec-head reveal">
+      <span class="num">04</span>
+      <div><h2>과제 · 평가 · 오용 기준 및 학습자의 권리</h2><p class="sec-sub">변화하는 평가 방식과 제출 전 점검</p></div>
+    </div>
+
+    <div class="grid-3 reveal">
+      <article class="card tilt"><h3><i class="dot"></i>과제 제출 요구사항</h3><ul><li><strong>(필수)</strong> 참고 문헌 기록</li><li><strong>(선택)</strong> ‘AI 활용 보고서’ 제출 요구 가능</li><li>요약·번역보다 문제해결 · 사례분석 · 협업 과제 확대</li></ul></article>
+      <article class="card tilt"><h3><i class="dot sky"></i>과정 중심 · 정성 검토</h3><ul><li>수행 과정 단계별 기록 · 성찰, 중간 산출물 제출</li><li><strong>구두 확인 병행</strong> — 발표, 질의응답, 구술 인터뷰</li></ul></article>
+      <article class="card tilt"><h3><i class="dot amber"></i>시험 운영 방식</h3><ul><li>원칙적으로 <strong>오프라인 시험</strong> 권장</li><li>온라인 시험은 서술형 중심 출제 + 구술 검증 병행</li></ul></article>
+    </div>
+
+    <div class="block reveal">
+      <h3 class="block-title"><span class="tag">04-2</span>AI 오용 5가지 징후 — 제출 전 스스로 점검 <small>내 과제에 있다면 체크하세요</small></h3>
+      <div class="callout quote"><strong>[평가에서의 AI 오용 정의]</strong> <em>(Joint Council for Qualifications)</em> “학습자가 하나 이상의 AI 도구를 사용했으나 사용 사실을 적절하게 인정하지 않고, 자신의 것이 아닌 과제(작업물)를 평가를 위해 제출한 경우”</div>
+      <div class="signs" id="signs"></div>
+      <div class="sign-result card" id="signResult" aria-live="polite"></div>
+    </div>
+
+    <div class="block reveal">
+      <h3 class="block-title"><span class="tag">04-3</span>위반 등급별 조치 예시 <small>등급을 눌러 보세요</small></h3>
+      <div class="levels" id="levels"></div>
+      <div class="grid-2 mt">
+        <article class="card"><h3><i class="dot green"></i>충분한 소명 기회 보장</h3><p>부정행위 판단 전 <strong>면담이나 소명 절차</strong>를 통해 충분히 소명할 기회를 보장·검토합니다.</p></article>
+        <article class="card"><h3><i class="dot green"></i>AI 탐지 도구의 한계</h3><p>정확도·신뢰도 한계로 참고자료로만 활용하며, <strong>징계의 결정적 증거로 인정하지 않습니다.</strong> (사용 시 목적·범위·한계 사전 고지 의무)</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 CHECKLIST -->
+  <section class="sec" id="checklist">
+    <div class="sec-head reveal">
+      <span class="num">05</span>
+      <div><h2>과제 제출용 자가 진단 체크리스트</h2><p class="sec-sub">14개 항목을 [확인] 또는 [해당 없음]으로 선택하세요 · 선택은 이 브라우저에 저장됩니다</p></div>
+    </div>
+    <div class="chk-layout reveal">
+      <div class="card chk-main">
+        <div class="chk-group-title">준비 · 활동 · 평가</div>
+        <ol class="chk-list" id="chkList"></ol>
+      </div>
+      <aside class="card chk-side">
+        <div class="ring" id="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="ring-bg" cx="60" cy="60" r="52" /><circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52" /></svg><div class="ring-text"><strong id="ringNum">0</strong><span>/ 14</span></div></div>
+        <p class="chk-msg" id="chkMsg" aria-live="polite">항목을 하나씩 체크해 보세요.</p>
+        <div class="chk-btns">
+          <button class="btn primary small" id="chkCopy" type="button">결과 복사</button>
+          <button class="btn ghost small" id="chkReset" type="button">초기화</button>
+        </div>
+        <p class="tiny muted" id="chkCopied" aria-live="polite"></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="sec alt" id="quiz">
+    <div class="sec-head reveal">
+      <span class="num">Q</span>
+      <div><h2>5문제 퀴즈로 마무리</h2><p class="sec-sub">배운 내용을 확인해 보세요</p></div>
+    </div>
+    <div class="card quiz reveal" id="quizBox" aria-live="polite"></div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="sec closing" id="closing">
+    <div class="sec-head reveal"><span class="num">★</span><div><h2>학습자를 위한 5가지 핵심 실천 수칙</h2><p class="sec-sub">AI를 ‘대신 쓰는 도구’가 아닌 ‘함께 성장하는 협업자’로</p></div></div>
+    <div class="grid-5 reveal">
+      <article class="card tilt"><b class="big">1</b><h3>먼저 확인</h3><p>수업·과제별 허용 범위와 인용 규칙을 사전에 확인하고, 불분명하면 교수자에게 질문하기</p></article>
+      <article class="card tilt"><b class="big">2</b><h3>투명 공개</h3><p>AI 사용 여부, 도구, 활용 단계, 출처를 정직하고 명확하게 밝히기</p></article>
+      <article class="card tilt"><b class="big">3</b><h3>비판 검증</h3><p>AI 답변은 2차 자료로 보고 1차 출처 대조 · 팩트체크 · 직접 재구성하기</p></article>
+      <article class="card tilt"><b class="big">4</b><h3>정보 · 권리</h3><p>개인정보 · 비공개 수업자료 입력 금지, 저작권과 차별 · 편향 표현 점검하기</p></article>
+      <article class="card tilt"><b class="big">5</b><h3>주도권 유지</h3><p>최종 판단과 책임은 나에게 있으며, 스스로의 사고력과 이해도 점검하기</p></article>
+    </div>
+    <div class="thanks reveal"><strong>감사합니다 · Q&amp;A</strong><span>원문 출처: 교육부 · 한국대학교육협의회 「대학 AI 활용 윤리 가이드라인」 (2026. 8. 21.) · 연구진: 김자미 · 유길상 · 김예슬 · 황인영 · 박재희 (고려대학교)</span></div>
+  </section>
+</main>
+
+<footer class="footer">대학 AI 활용 윤리 가이드라인 (학습자용) 인터랙티브 가이드</footer>
+<button class="to-top" id="toTop" type="button" aria-label="맨 위로">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
